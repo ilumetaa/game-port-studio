@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- The SMASHDOWN game lives unchanged in public/smashdown.html and is embedded full-screen by an iframe on `/`; never edit the game file (user asked for an unchanged port).
